@@ -46,3 +46,19 @@ class ScreenModeNotifier extends Notifier<ScreenMode> {
 final screenModeProvider = NotifierProvider<ScreenModeNotifier, ScreenMode>(
   ScreenModeNotifier.new,
 );
+
+/// Which side is up when the app turns its own picture (see ForcedScreen).
+class ScreenFlipNotifier extends Notifier<bool> {
+  static const key = 'screenFlip';
+  @override
+  bool build() => ref.read(sharedPrefsProvider).getBool(key) ?? false;
+
+  void toggle() {
+    state = !state;
+    ref.read(sharedPrefsProvider).setBool(key, state);
+  }
+}
+
+final screenFlipProvider = NotifierProvider<ScreenFlipNotifier, bool>(
+  ScreenFlipNotifier.new,
+);

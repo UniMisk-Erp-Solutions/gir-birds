@@ -15,6 +15,7 @@ import '../core/reliability/healing.dart';
 import '../core/reliability/reliability.dart';
 import '../core/kiosk/idle_watcher.dart';
 import '../core/kiosk/screen_mode.dart';
+import '../core/kiosk/forced_screen.dart';
 import '../core/perf/perf.dart';
 import '../core/theme/app_theme.dart';
 import '../features/hub/hub_screen.dart';
@@ -209,7 +210,8 @@ class _GirPuzzleAppState extends ConsumerState<GirPuzzleApp> {
         _CupertinoFallback(),
       ],
       supportedLocales: AppLocalizations.supportedLocales,
-      builder: (context, child) => PerfMonitor(
+      builder: (context, child) => ForcedScreen(
+        child: PerfMonitor(
         child: KioskFrame(
           child: BrandFooter(
             child: KioskIdleWatcher(
@@ -246,6 +248,7 @@ class _GirPuzzleAppState extends ConsumerState<GirPuzzleApp> {
             ),
           ),
         ),
+      ),
       ),
     );
   }

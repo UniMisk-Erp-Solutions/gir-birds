@@ -213,6 +213,10 @@ class _SettingsSheet extends ConsumerWidget {
                 () async {
                   // Staff only: visitors must not turn a mounted screen.
                   if (await askSettingsPin(context)) {
+                    // Horizontal pressed again: turn it the other way up.
+                    if (m == mode && m == ScreenMode.horizontal) {
+                      ref.read(screenFlipProvider.notifier).toggle();
+                    }
                     ref.read(screenModeProvider.notifier).set(m);
                   }
                 },
