@@ -1,0 +1,31 @@
+peafowl|0|01.png
+painted_francolin|0|%USERPROFILE%\Downloads\Gemini_Generated_Image_f9cca3687a818a17.png
+sandgrouse|0|05.png
+green_pigeon|0|06.png
+spotted_dove|0|07.png
+parakeet|0|08.png
+barbet|0|09.png
+mottled_wood_owl|1|Mottled Wood Owl in Gir Forest.png
+spotted_owlet|1|Spotted Owlet in Gir Tree Hollow.png
+serpent_eagle|1|Crested Serpent Eagle in Gir Forest.png
+hawk_eagle|1|Crested Hawk-Eagle in Gir Woodland.png
+indian_robin|1|Indian Robin in Gir’s Rocky Scrub.png
+fantail|1|White-browed Fantail in Gir Woodland (2).png
+oriole|1|Black-hooded oriole in Gir woodland (2).png
+sunbird|1|Purple Sunbird and Orange Blossoms.png
+thick_flowerpecker|1|Thick-billed Flowerpecker in Gir Woodland.png
+pale_flowerpecker|1|Gir Flowerpecker on Mistletoe.png
+pintail|1|Northern Pintail After the Storm.png
+shoveler|1|8b4b2cac-6b1d-40b3-9f46-19360551fb3a.png
+gadwall|1|0eb0ca9f-4921-4439-8374-4ca38f9bba47.png
+wigeon|1|4b8bfd54-5e17-4d55-b85a-8a51e8a2594d.png
+teal|1|9228a9ca-8b1c-4027-9a02-20555610a3b3.png
+garganey|1|Garganey at Lilac Lotus Dawn.png
+osprey|1|Osprey Over a Calm Gir Lake.png
+verditer|1|Verditer Flycatcher in a Banyan Grove.png
+red_flycatcher|1|Red-breasted Flycatcher at Peach Sunrise.png
+pitta|1|Indian Pitta by a Forest Stream.png
+jacana|1|Bronze_Winged_Jacana_Monsoon_1920x1080.png
+forest_1|1|5445.jpeg
+forest_2|1|7854.jpeg
+forest_3|1|WhatsApp Image 2026-12-19 at 3.29.33 PM.jpeg

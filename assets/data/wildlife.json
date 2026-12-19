@@ -668,6 +668,30 @@
      "hi": "यह दिन में चट्टानी पहाड़ियों में आराम करता है और रात में शिकार करता है, लगभग बिना आवाज़ किए उड़ता है।"
     }
    ]
-  }
- ]
+  },
+    {"id": "mottled_wood_owl", "asset": "assets/puzzles/birds/mottled_wood_owl.jpg", "en": "Mottled Wood Owl", "gu": "ટપકાંવાળું વન ઘુવડ", "hi": "चितकबरा वन उल्लू", "animals": [], "facts": []},
+    {"id": "spotted_owlet", "asset": "assets/puzzles/birds/spotted_owlet.jpg", "en": "Spotted Owlet", "gu": "ચીબરી", "hi": "खूसट उल्लू", "animals": [], "facts": []},
+    {"id": "serpent_eagle", "asset": "assets/puzzles/birds/serpent_eagle.jpg", "en": "Crested Serpent Eagle", "gu": "સાપમાર ગરુડ", "hi": "सर्प चील", "animals": [], "facts": []},
+    {"id": "hawk_eagle", "asset": "assets/puzzles/birds/hawk_eagle.jpg", "en": "Changeable Hawk-Eagle", "gu": "મોરબાજ", "hi": "मोरबाज़", "animals": [], "facts": []},
+    {"id": "indian_robin", "asset": "assets/puzzles/birds/indian_robin.jpg", "en": "Indian Robin", "gu": "દેવચકલી", "hi": "कलचिड़ी", "animals": [], "facts": []},
+    {"id": "fantail", "asset": "assets/puzzles/birds/fantail.jpg", "en": "White-browed Fantail", "gu": "નાચણ", "hi": "नाचन", "animals": [], "facts": []},
+    {"id": "oriole", "asset": "assets/puzzles/birds/oriole.jpg", "en": "Black-hooded Oriole", "gu": "કાળા માથાનો પીળક", "hi": "काले सिर वाला पीलक", "animals": [], "facts": []},
+    {"id": "sunbird", "asset": "assets/puzzles/birds/sunbird.jpg", "en": "Purple Sunbird", "gu": "જાંબલી શક્કરખોરો", "hi": "बैंगनी शक्करखोरा", "animals": [], "facts": []},
+    {"id": "thick_flowerpecker", "asset": "assets/puzzles/birds/thick_flowerpecker.jpg", "en": "Thick-billed Flowerpecker", "gu": "જાડી ચાંચનો ફૂલસૂંઘણો", "hi": "मोटी चोंच वाला फूलचुक्की", "animals": [], "facts": []},
+    {"id": "pale_flowerpecker", "asset": "assets/puzzles/birds/pale_flowerpecker.jpg", "en": "Pale-billed Flowerpecker", "gu": "ફૂલસૂંઘણો", "hi": "फूलचुक्की", "animals": [], "facts": []},
+    {"id": "pintail", "asset": "assets/puzzles/birds/pintail.jpg", "en": "Northern Pintail", "gu": "સિંગપર", "hi": "सींकपर", "animals": [], "facts": []},
+    {"id": "shoveler", "asset": "assets/puzzles/birds/shoveler.jpg", "en": "Northern Shoveler", "gu": "ગયણો", "hi": "तिदारी", "animals": [], "facts": []},
+    {"id": "gadwall", "asset": "assets/puzzles/birds/gadwall.jpg", "en": "Gadwall", "gu": "લુહાર બતક", "hi": "मैल", "animals": [], "facts": []},
+    {"id": "wigeon", "asset": "assets/puzzles/birds/wigeon.jpg", "en": "Eurasian Wigeon", "gu": "પિયાસણ", "hi": "पियासन", "animals": [], "facts": []},
+    {"id": "teal", "asset": "assets/puzzles/birds/teal.jpg", "en": "Common Teal", "gu": "નાની મુરઘાબી", "hi": "छोटी मुर्गाबी", "animals": [], "facts": []},
+    {"id": "garganey", "asset": "assets/puzzles/birds/garganey.jpg", "en": "Garganey", "gu": "ચેતવા", "hi": "चैता", "animals": [], "facts": []},
+    {"id": "osprey", "asset": "assets/puzzles/birds/osprey.jpg", "en": "Osprey", "gu": "માછીમાર", "hi": "मछलीमार", "animals": [], "facts": []},
+    {"id": "verditer", "asset": "assets/puzzles/birds/verditer.jpg", "en": "Verditer Flycatcher", "gu": "નીલ માખીમાર", "hi": "नीलकंठी मक्खीमार", "animals": [], "facts": []},
+    {"id": "red_flycatcher", "asset": "assets/puzzles/birds/red_flycatcher.jpg", "en": "Red-breasted Flycatcher", "gu": "લાલ છાતી માખીમાર", "hi": "लाल सीना मक्खीमार", "animals": [], "facts": []},
+    {"id": "pitta", "asset": "assets/puzzles/birds/pitta.jpg", "en": "Indian Pitta", "gu": "નવરંગ", "hi": "नवरंग", "animals": [], "facts": []},
+    {"id": "jacana", "asset": "assets/puzzles/birds/jacana.jpg", "en": "Bronze-winged Jacana", "gu": "કાંસ્ય-પાંખ જળમાંજર", "hi": "जल पीपी", "animals": [], "facts": []},
+    {"id": "forest_1", "asset": "assets/puzzles/birds/forest_1.jpg", "en": "Gir Forest Birds", "gu": "ગીર જંગલનાં પક્ષીઓ", "hi": "गिर वन के पक्षी", "animals": [], "facts": []},
+    {"id": "forest_2", "asset": "assets/puzzles/birds/forest_2.jpg", "en": "Peafowl in Dry Forest", "gu": "સૂકા જંગલમાં મોર", "hi": "सूखे जंगल में मोर", "animals": [], "facts": []},
+    {"id": "forest_3", "asset": "assets/puzzles/birds/forest_3.jpg", "en": "Monsoon in Gir", "gu": "ગીરમાં ચોમાસું", "hi": "गिर में मानसून", "animals": [], "facts": []}
+  ]
 }

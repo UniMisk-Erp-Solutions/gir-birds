@@ -9,7 +9,7 @@ void main() {
 
   test('every bird scene has a bundled 16:9 picture', () async {
     final data = await const WildlifeRepository().load();
-    expect(data.scenes.length, 10);
+    expect(data.scenes.length, 34);
     for (final s in data.scenes) {
       expect(s.wideAsset, isNotNull, reason: s.id);
       await rootBundle.load(s.wideAsset!);

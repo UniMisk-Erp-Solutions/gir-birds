@@ -3,7 +3,7 @@
 Flutter kiosk app. This copy was **rebuilt from a debug APK**, not taken from the original project.
 
 ## Changes in this copy
-- 16:9 puzzle boards on wide screens (`assets/puzzles/birds_wide/`; nine of the ten pictures are still temporary).
+- 16:9 puzzle boards on wide screens (`assets/puzzles/birds_wide/`; 34 pictures; Grey Francolin, Jungle Bush Quail and Indian Eagle-Owl wide pictures are still temporary).
 - Screen direction setting: Auto, Vertical, Horizontal.
 - Test build id `in.gujarat.tourism.gir_puzzle.rebuild`.
 
